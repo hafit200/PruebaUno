@@ -31,8 +31,7 @@ public class Prueba1 {
         Operativo op = new Operativo(
                 nombre,
                 920,
-                tipoTrabajo,
-                diasTrabajados,
+                diasTrabajados, tipoTrabajo,
                 edadHijo);
 
         double sueldoFinal = op.calcularSueldoFinal();

@@ -33,36 +33,20 @@ package prueba1;
         return nombre;
     }
 
-    public void setNombre(String nombre) {
-        this.nombre = nombre;
-    }
-
     public double getSueldoBase() {
         return sueldoBase;
-    }
-
-    public void setSueldoBase(double sueldoBase) {
-        this.sueldoBase = sueldoBase;
     }
 
     public int getNumHijos() {
         return numHijos;
     }
 
-    public void setNumHijos(int numHijos) {
-        this.numHijos = numHijos;
-    }
-
     public int getHijosMenores() {
         return hijosMenores;
-    }
-
-    public void setHijosMenores(int hijosMenores) {
-        this.hijosMenores = hijosMenores;
     }
 
     public double calcularBonificacionHijos() {
         return (numHijos * 20) + (hijosMenores * 15);
     }
-    }
+}
 

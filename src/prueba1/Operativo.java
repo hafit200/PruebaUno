@@ -13,16 +13,17 @@ public class Operativo extends Personal {
     private String tipoTrabajo;
     private int diasTrabajados;
 
-    public Operativo(String nombre, int numHijos, String tipoTrabajo, int hijosMenores, int diasTrabajados) {
+    public Operativo(String nombre, int numHijos, int hijosMenores, String tipoTrabajo, int diasTrabajados) {
 
         super(nombre, 920, numHijos, hijosMenores);
+
         this.tipoTrabajo = tipoTrabajo;
         this.diasTrabajados = diasTrabajados;
     }
 
     public double calcularSueldo() {
 
-        double bonoTrabajo = 0;
+        double bonoTrabajo;
 
         if (tipoTrabajo.equalsIgnoreCase("campo")) {
             bonoTrabajo = diasTrabajados * 10;
@@ -35,19 +36,7 @@ public class Operativo extends Personal {
                 + calcularBonificacionHijos();
     }
 
-    public String getTipoTrabajo() {
-        return tipoTrabajo;
-    }
-
-    public void setTipoTrabajo(String tipoTrabajo) {
-        this.tipoTrabajo = tipoTrabajo;
-    }
-
-    public int getDiasTrabajados() {
-        return diasTrabajados;
-    }
-
-    public void setDiasTrabajados(int diasTrabajados) {
-        this.diasTrabajados = diasTrabajados;
+    double calcularSueldoFinal() {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
 }

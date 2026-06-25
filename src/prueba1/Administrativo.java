@@ -18,6 +18,7 @@ public class Administrativo extends Personal {
             String jornada, int diasTrabajados) {
 
         super(nombre, 850, numHijos, hijosMenores);
+
         this.jornada = jornada;
         this.diasTrabajados = diasTrabajados;
     }
@@ -29,21 +30,5 @@ public class Administrativo extends Personal {
         return getSueldoBase()
                 + bonoJornada
                 + calcularBonificacionHijos();
-    }
-
-    public String getJornada() {
-        return jornada;
-    }
-
-    public void setJornada(String jornada) {
-        this.jornada = jornada;
-    }
-
-    public int getDiasTrabajados() {
-        return diasTrabajados;
-    }
-
-    public void setDiasTrabajados(int diasTrabajados) {
-        this.diasTrabajados = diasTrabajados;
     }
 }
